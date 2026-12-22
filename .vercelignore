@@ -1,0 +1,7 @@
+.env
+.env.*
+.vercel
+data/
+uploads/
+node_modules/
+npm-debug.log*

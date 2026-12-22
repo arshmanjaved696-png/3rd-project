@@ -1,0 +1,14 @@
+{
+  "outputDirectory": "public",
+  "functions": {
+    "api/index.mjs": {
+      "includeFiles": "{index.html,admin.html,payment.html,start-project.html,admin.js,payment.js,project.js,project.css,site.css,site.js,project-feature.mjs,server.mjs,database.mjs}"
+    }
+  },
+  "rewrites": [
+    {
+      "source": "/:path*",
+      "destination": "/api/index?__path=/:path*"
+    }
+  ]
+}
