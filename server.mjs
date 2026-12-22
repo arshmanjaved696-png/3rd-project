@@ -228,5 +228,5 @@ if (!process.env.VERCEL) {
   const host=process.env.HOST||'127.0.0.1';
   server.listen(port,host,()=>{console.log(`Hassan Group website: http://localhost:${port}`);if(!adminConfigured)console.log('Admin is locked until ADMIN_USERNAME, ADMIN_PASSWORD and a 32+ character SESSION_SECRET are configured.');});
 }
-
+export default handleRequest;
 
